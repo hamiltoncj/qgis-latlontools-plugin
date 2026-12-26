@@ -404,7 +404,7 @@ def utm(values, feature, parent):
 
     <h4>Example usage</h4>
     <ul>
-      <li><b>utm</b>(46.2, 6.1) &rarr; '32N 276261 512035'</li>
+      <li><b>utm</b>(46.2, 6.1) &rarr; '32N 276261 5120358'</li>
       <li><b>utm</b>(46.2, 6.1, 2) &rarr; '32N 276260.62 5120357.75'</li>
       <li><b>utm</b>(5812456.38,679048.05, 0, 'EPSG:3857') &rarr; '32N 276260 5120357'</li>
     </ul>
